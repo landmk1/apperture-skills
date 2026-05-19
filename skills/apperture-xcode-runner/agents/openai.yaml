@@ -1,0 +1,7 @@
+interface:
+  display_name: "Apperture Xcode Runner"
+  short_description: "Build, launch, and report Xcode app status"
+  default_prompt: "Use $apperture-xcode-runner after app changes so the build runs and Apperture can show the launched app."
+
+policy:
+  allow_implicit_invocation: true
